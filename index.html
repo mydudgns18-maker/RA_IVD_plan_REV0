@@ -1,0 +1,164 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>IVD Plan · 인허가 산출기</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7f9;color:#172d39;font:16px/1.55 "Pretendard","Malgun Gothic",sans-serif;letter-spacing:-.03em}header{background:#103440;color:white}nav,main{width:min(1220px,94%);margin:auto}nav,.flex,button,.title,.country{display:flex;align-items:center;gap:10px}nav{height:70px;gap:30px}.brand{font:700 23px Arial;letter-spacing:-1px;margin-right:14px}button,input,select{font:inherit;color:inherit;letter-spacing:inherit;border-radius:8px;border:1px solid #d7e0e5;background:white;padding:10px 12px;font-size:14px}button{cursor:pointer;justify-content:center;font-weight:600}button:hover{filter:brightness(.94)}nav button{height:100%;background:none;border:0;border-radius:0;color:#c6d8dc;padding:0 4px}nav .active{color:white;box-shadow:inset 0 -3px #49deba}.push{margin-left:auto}nav .push{border:1px solid #608089;border-radius:8px;height:38px;padding:0 14px;color:white}svg{flex:none}h1,h2,p{margin:0}h1{font-size:29px;letter-spacing:-.055em}h2{font-size:18px;letter-spacing:-.04em}.intro{margin:30px 0 23px}.muted,small,p{color:#627581;font-size:14px}small{font-size:13px}.layout{display:grid;grid-template-columns:320px 1fr;gap:22px;align-items:start}.box,.stat{border:1px solid #dfe7eb;background:white;border-radius:15px;box-shadow:0 2px 4px #17333e04;overflow:hidden}aside{padding:21px}.title{justify-content:space-between}.plain{border:0;padding:3px;background:none;color:#58707c;font-weight:500;gap:5px}label{display:block;font-size:14px;font-weight:600;margin:15px 0 6px}input,select{width:100%;min-width:0;height:42px;font-weight:400}select{appearance:none;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Cpath d='M3 6l5 5 5-5' fill='none' stroke='%23576e79' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 12px center;padding-right:32px}input:focus,select:focus{outline:2px solid #24ac96}hr{border:0;border-top:1px solid #e6ebee;margin:21px 0 16px}.country{font-weight:650;font-size:14px;margin:14px 0 5px;gap:8px}.country input,input[type=checkbox]{width:17px;height:17px;accent-color:#008873;margin:0}.country small{font-weight:400}.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}.stat{padding:21px 23px;background:#def6f0;border-color:#c9ece5;color:#075e54;position:relative}.stat+.stat{background:#e6efff;border-color:#d6e4fa;color:#234e91}.stat>*{position:relative}.stat .art{position:absolute;right:0;bottom:0;width:37%;height:58%}.stat b{display:block;font-size:clamp(23px,2.25vw,33px);letter-spacing:-.055em;margin:10px 0 3px;line-height:1.3}.stat small{color:inherit}.stat .flex{font-size:15px;font-weight:600}.stat i{font-style:normal;font-size:18px}.panel{margin-top:18px}.panel>.title{padding:20px 23px}.chip{font-size:13px;color:#007563;background:#e4f7f2;padding:3px 9px;border-radius:6px}table{width:100%;border-collapse:collapse;font-size:15px;text-align:left}th{background:#f6f9fb;color:#586c7a;font-size:14px;font-weight:500}td,th{padding:14px 10px;border-block:1px solid #e9eef1}td:first-child,th:first-child{padding-left:23px}td:last-child,th:last-child{padding-right:22px;text-align:right}td small{display:block;margin-top:3px}td b{font-weight:650}td button{margin-left:auto}.foot{padding:14px 22px;font-size:13px;color:#566b78}.chart{padding:0 23px 20px}.row{display:grid;grid-template-columns:110px 1fr 110px;align-items:center;font-size:14px;height:39px}.track{height:100%;display:flex;align-items:center;background:linear-gradient(to right,#e6edf0 1px,transparent 1px) 0 0/25% 100%;border-right:1px solid #e6edf0}.bar{height:13px;background:#98dfd0;border-radius:4px;overflow:hidden}.bar div{height:100%;background:#079985}.axis{position:relative;height:23px}.axis span{position:absolute;transform:translateX(-50%);font-size:12px;color:#657b88}.right{text-align:right}.key{font-size:13px;color:#536977}.key:before{content:"";display:inline-block;background:#079985;width:10px;height:10px;margin-right:5px;border-radius:2px}.key:last-child:before{background:#98dfd0}summary{font-size:14px;font-weight:600;cursor:pointer;padding:6px 0}details p{margin:6px 0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pair label{margin:7px 0}dialog{width:min(620px,94vw);border:none;border-radius:16px;padding:26px;color:inherit}dialog::backdrop{background:#0a263a70}dialog p{margin:10px 0;line-height:1.8}a{color:#007c70;margin-right:12px;font-size:14px}.primary{background:#008571;color:white;border:0;width:100%;margin-top:18px}footer{padding:20px 0 34px;font-size:13px;color:#627581}.printonly{display:none}.warn{color:#ae4626}section{min-width:0}button:hover{opacity:.86}#note{margin-top:14px}
+[hidden]{display:none!important}
+.brandtext{font-size:14px;border-left:1px solid #55717a;padding-left:20px;color:#d2e2e4}
+nav{gap:14px}.brand{margin:0}nav .export{height:38px;background:#d4fbef;color:#10463e;border-radius:8px;padding:0 15px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid #dbe4e9;border-radius:13px;margin:0 0 24px;overflow:hidden;padding:5px;gap:4px}
+.tabs button{border:0;gap:12px;font-size:17px;color:#455b6b;padding:14px 6px;line-height:1.4}
+.tabs small{font:600 13px Arial;color:#6a7e8d}.tabs [aria-selected=true]{background:#086f65;color:#fff;box-shadow:0 3px 8px #0e55491c}.tabs [aria-selected=true] small{color:#c8f2e8}
+.tabs svg{box-shadow:0 0 0 1px #738a962e;border-radius:4px}
+.layout{grid-template-columns:330px minmax(0,1fr);gap:24px}
+.heading{margin:0 0 15px;gap:10px}.heading h2{font-size:21px}.heading>.flex{flex-wrap:wrap}
+#csv{white-space:nowrap}label small{font-weight:400;margin-left:6px}
+.stat b{font-size:clamp(22px,2vw,29px);overflow-wrap:anywhere}.stat b i{white-space:nowrap}.stat{padding:20px 22px}.stat .art{height:42%;width:30%}
+.panel>.title{padding:17px 22px}
+.key:before{background:#9edbd0}.key:last-child:before{background:#087f75}
+#schedule{padding:0 22px 15px}.duration{display:grid;grid-template-columns:45px minmax(0,1fr) 85px 105px;align-items:center;gap:12px;min-height:40px;font-size:14px;text-align:right}.duration strong{text-align:left}.rail{display:flex;background:#eff3f5;border-radius:5px;height:15px;overflow:hidden}.rail i{background:#9edbd0}.rail i+i{background:#087f75}.duration small{font-variant-numeric:tabular-nums}
+.foot{background:#f8fafb;line-height:1.7;border-top:1px solid #e6edf0}
+td,th{padding:10px 12px;font-variant-numeric:tabular-nums}td:not(:first-child),th:not(:first-child){text-align:right;width:28%}
+tbody tr:last-child{font-weight:bold;color:#006958}tbody tr:last-child td{border-bottom:0}
+.review{margin:16px 0 0;border-left:3px solid #258a80;padding:2px 14px;font-size:14px}.review p{margin-top:3px}
+#rate{font-size:13px}.pair input{margin-top:6px}aside details{padding:12px 0 0;margin-top:16px;border-top:1px solid #e5ebed}
+aside label{margin-top:16px}aside p{font-size:13px;line-height:1.65;margin-top:7px}
+input,select{background-color:#fbfcfd}select:disabled{opacity:.6}
+#error{padding:22px;border:1px solid #ebd3a8;border-radius:12px;background:#fff9eb;color:#795016}
+button:disabled{opacity:.5;cursor:default}
+@media(max-width:1060px){.layout{grid-template-columns:282px minmax(0,1fr);gap:16px}.stat{padding:16px}.tabs button{gap:7px}.stat b{font-size:22px}}
+@media screen and (max-width:900px){.layout{display:block}aside{margin-bottom:20px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.brandtext,.asof{display:none}.tabs button{flex-wrap:wrap}.tabs small{display:none}}
+@media screen and (max-width:620px){.intro{margin:18px 0}.intro p{font-size:13px;margin-top:5px}.tabs{padding:4px;margin-bottom:14px;gap:2px}.tabs button{font-size:14px;flex-direction:column;padding:10px 1px;gap:6px}nav{gap:8px}.brand{font-size:17px;gap:4px}.brand svg{width:24px}nav .push,nav .export{font-size:13px;padding:0 8px;height:35px;gap:4px}nav .export svg{display:none}h1{font-size:23px}h2{font-size:16px}.heading h2{font-size:18px}.heading>.flex{gap:5px}aside{padding:15px}.fields{display:block}.stats{grid-template-columns:1fr;gap:10px}.panel>.title,.foot{padding:14px}#schedule{padding:0 14px 10px}.duration{grid-template-columns:28px 1fr 60px 77px;font-size:12px;gap:6px}.duration small,.key,#rate{font-size:12px}td,th,td:first-child,td:last-child,th:first-child,th:last-child{font-size:13px;padding:10px 7px;overflow-wrap:anywhere}td:not(:first-child),th:not(:first-child){width:31%}.title{flex-wrap:wrap}}
+@media print{@page{size:A4;margin:13mm}header,.tabs,aside,button,.asof,.intro p,dialog{display:none!important}body{background:white;print-color-adjust:exact}main{width:100%}.layout{display:block}.intro{margin:0}.printonly{display:block;margin:10px 0 20px;font-size:14px;overflow-wrap:anywhere}.panel,.stat{break-inside:avoid}.stat b{font-size:21px}.panel>.title{padding:12px 18px}td,th{padding:8px}.foot{padding:10px 18px}.duration{min-height:32px}footer{padding:14px 0}}
+</style>
+<header><nav><div class="brand flex"><svg width="32" height="34" viewBox="0 0 32 34"><path fill="#60e2c4" d="M1 9 16 1l15 8-15 8zM1 17l5-3 10 5 10-5 5 3-15 8z"/><path fill="#fff" d="m1 25 5-3 10 5 10-5 5 3-15 8z"/></svg>IVD Plan</div><span class="brandtext">체외진단의료기기 인허가</span><button class="push" onclick="sources()">산출 근거</button><button class="export" data-i="print" onclick="window.print()" id="print">보고서 인쇄</button></nav></header>
+<main>
+<div class="intro title"><div><h1>인허가 일정·비용 산출기</h1><p>시장을 선택하고 신청 조건을 조정하면 예상 완료일과 예산이 바로 반영됩니다.</p></div><small class="asof">자료 기준　2026. 12. 16.</small></div>
+<div class="tabs" id="tabs" role="tablist" aria-label="대상 시장"></div>
+<div id="report" class="printonly"></div>
+<div class="layout" role="tabpanel" id="panel">
+<aside class="box"><div class="title"><h2 class="flex" data-i="sliders">산출 조건</h2><button class="plain" onclick="resetMarket()" data-i="reset">이 탭 초기화</button></div>
+<label for="product">품목명 <small>모든 탭 공통</small></label><input id="product" placeholder="예) 혈당측정검사지" maxlength="100">
+<div id="forms"></div>
+</aside>
+<section>
+<div class="title heading"><div class="flex"><h2 id="market"></h2><span id="route" class="chip"></span></div><button id="csv" class="plain" data-i="down" onclick="downloadCSV()">CSV 저장</button></div>
+<div id="error" role="alert" hidden></div>
+<div id="result" aria-live="polite">
+<div class="stats"><div class="stat"><div class="flex" data-i="cal">예상 소요 기간</div><b id="time"></b><small id="dates"></small></div><div class="stat"><div class="flex" data-i="coin">예상 비용 합계</div><b id="cost"></b><small id="local"></small></div></div>
+<div class="box panel">
+<div class="title"><h2>예상 일정</h2><div class="flex"><span class="key">사전 준비</span><span class="key">신청·심사</span></div></div>
+<div id="schedule"></div><div class="foot" id="goal"></div></div>
+<div class="box panel"><div class="title"><h2>비용 명세</h2><small id="rate"></small></div>
+<table><thead><tr><th>비용 항목</th><th>최소 금액</th><th>최대 금액</th></tr></thead><tbody id="rows"></tbody></table><div class="foot" id="scope"></div></div>
+<div class="review"><b>검토 포인트</b><p id="review"></p></div>
+</div>
+</section></div>
+<footer>자료가 준비된 단일 품목의 기획용 추정치입니다. 품목명으로 등급을 자동 판정하지 않습니다. 실제 일정과 비용은 보완 요청, 시험 범위 및 적용 환율에 따라 달라집니다.</footer></main>
+<dialog id="modal"><div class="title"><h2>산출 근거 및 적용 범위</h2><button class="plain" onclick="$('modal').close()">닫기 ✕</button></div><div id="refs"></div></dialog>
+<script>
+const $=id=>document.getElementById(id),num=id=>Number($(id).value),fmt=n=>n.toLocaleString('ko-KR',{maximumFractionDigits:4}),paths={cal:'M4 5h16v16H4zM8 3v5m8-5v5M4 11h16',coin:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M6 8l3 9 3-9 3 9 3-9M5 12h14',sliders:'M3 6h6m4 0h8M3 18h10m4 0h4M9 3v6h4V3zM13 15v6h4v-6z',reset:'M3 4v6h6M4 9a9 9 0 1 1 1 9',print:'M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6z',down:'M12 3v12m-5-5 5 5 5-5M4 15v6h16v-6'}
+document.querySelectorAll('[data-i]').forEach(el=>el.insertAdjacentHTML('afterbegin','<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[el.dataset.i]+'"/></svg>'))
+document.querySelectorAll('.stat').forEach((el,i)=>el.insertAdjacentHTML('afterbegin','<svg class="art" preserveAspectRatio="none" viewBox="0 0 160 85" fill="none" stroke="'+(i?'#6496ec':'#1dbda1')+'" stroke-opacity=".28">'+Array.from({length:15},(_,j)=>'<path d="M0 90 C65 '+(82-j*3)+' 95 '+(98-j*6)+' 165 '+(j*5)+'"/>').join('')+'</svg>'))
+const markets=['FDA','IVDR','WHO PQ','MFDS'],regions=['미국','유럽연합','세계보건기구','대한민국'],flags=['US','EU','PQ','KR'],units=['USD','EUR','USD','KRW']
+const data=[
+[['I','510(k) 면제',1,2,0,0,'면제 요건 충족 시 등록·리스팅 준비만 가정'],['I','510(k)',3,8,28653,28653,'90 FDA일',7163],['II','510(k)',3,8,28653,28653,'90 FDA일',7163],['I / II','De Novo',5,12,191020,191020,'150 FDA일',47755],['III','PMA',6,18,636732,636732,'자문위원회 없이 180 FDA일',159183],['II','510(k) 면제',1,2,0,0,'면제 요건 충족 시 등록·리스팅 준비만 가정']],
+[['A','비멸균 자체선언',1,3,0,0,'NB 심사 없음. 문서 마무리 가정'],['A','멸균',7,24,12941,24112,'멸균 관련 심사'],['B','NB 심사',7,26,32591,79132,'QMS 및 기술문서 심사'],['C','NB 심사',7,26,32591,79132,'QMS 및 기술문서 심사'],['D','NB 심사',9,30,44806,95277,'제품인증 및 EURL 협의 가정']],
+[['','대상 여부 미확인',0,0,0,0,''],['','전체 평가',9,18,18700,18700,'WHO 평가 목표 270일'],['','간소화 평가',4,10,8800,8800,'WHO 평가 목표 100일']],
+[['1등급','신고',0.3,1,85000,96000,'처리기간 5일'],['2등급','인증',0.3,1,130000,145000,'처리기간 5일 · 선행 기술문서 심사 완료 전제'],...[2,3,4].flatMap(n=>[['기술문서',3,6,719000,799000,'처리기간 65일'],['임상자료',4,9,1495000,1662000,'처리기간 80일'],['심사 불필요',0.5,2,158000,176000,'처리기간 10일']].map(([l,...a])=>[n+'등급','허가 · '+l,...a]))]]
+const defaults=[2,3,0,1],nameOf=(i,d)=>[d[0]?(i<2?'Class ':'')+d[0]:'',d[1]].filter(Boolean).join(' · ')
+function date(m){let d=new Date(field(current,'start').value+'T12:00:00'),day=d.getDate();d.setDate(1);d.setMonth(d.getMonth()+Math.floor(m));d.setDate(Math.min(day,new Date(d.getFullYear(),d.getMonth()+1,0).getDate())+Math.round(m%1*30));return d.toLocaleDateString('sv-SE')}
+const range=(a,b)=>fmt(a)+' ~ '+fmt(b),money=n=>Math.round(n)/10000
+function downloadCSV(){let link=document.createElement('a');link.href=URL.createObjectURL(new Blob(['\uFEFF'+csv.map(row=>row.map(x=>'"'+String(x).replace(/^[\s]*[=+@-]/,"'$&").replaceAll('"','""')+'"').join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));link.download='IVD_'+flags[current]+'_'+field(current,'start').value+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)}
+const who='https://extranet.who.int/prequal/vitro-diagnostics/',law='https://www.law.go.kr/LSW/flDownload.do?flSeq='
+const refs=[
+['FDA · FY 2027','2026.10.01~2027.09.30 신청료 기준입니다. 세 경로의 심사 목표는 보완 대기시간을 제외합니다. 소기업 승인을 선택하면 해당 감면액을 적용합니다. 시설등록비 $13,785는 선택 시 1회만 더합니다. 면제 여부, 동등제품 및 De Novo 요건을 별도 검토하세요.',['신청 수수료','https://www.fda.gov/industry/fda-user-fee-programs/medical-device-user-fee-amendments-mdufa-fees'],['심사 목표','https://www.fda.gov/media/177955/download#page=17']],
+['IVDR · 인증기관(NB) 예시','EU 조사에서 계약 후 QMS 및 제품 인증에 6~24개월이 보고됐습니다. 계약 대기와 보완을 고려해 범위를 가정했습니다. BSI 2025 요율로 신청 €5,895 + 결정 €491~737 + 감사 €2,185 × 3~8일을 가정합니다. B·C는 €3,930 × 5~14일을 더하고 D는 여기에 제품인증 €4,355와 협의 2~3일을 추가합니다. 실제 견적, 출장비, 외부시험 및 연간 비용은 별도입니다.',['EU 조사 54~55쪽','https://health.ec.europa.eu/document/download/59b9d90e-be42-4895-9f6f-bec35138bb0a_en?filename=md_nb_survey_certifications_applications_en.pdf#page=54'],['BSI 요율','https://www.bsigroup.com/siteassets/pdf/en/insights-and-media/insights/brochures/bsi-md-conformity-assessment-services-and-fees-ivdr-eur-en-gb.pdf']],
+['WHO PQ · 2026','WHO 사전적격성평가는 대상 제품에만 적용됩니다. 아래 목록과 간소화 자격을 확인한 뒤 선택하세요. 등급만으로 결정할 수 없습니다. 사전 접수 및 보완은 평가 목표에서 제외되며 성능평가는 별도 절차입니다.',['대상 품목 목록',who+'vitro-diagnostics-eligible-who-prequalification'],['절차와 비용',who+'prequalification-procedures-and-fees-vitro-diagnostics'],['평가 기간',who+'timelines']],
+['MFDS · 2026.09.18 시행','국내 일반 품목 기준으로 전자민원부터 방문·우편까지의 수수료를 표시합니다. 2등급 인증은 선행 기술문서 심사 완료를 전제하며 해당 심사비는 별도입니다. 허가 대상 2등급은 허가 경로를 선택하세요. 법정 신개발의료기기, 업허가 및 GMP는 산출 범위 밖입니다.',['별표 3 수수료',law+'169461661'],['신고',law+'169461715'],['인증',law+'123556837'],['허가','https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14710000067&HighCtgCD=A06001%3BA09006']]]
+const order=[0,1,3,2],names=['미국','유럽','WHO','한국']
+const symbols=[
+'<rect width="36" height="24" fill="white"/><path stroke="#c1374c" stroke-width="2" d="M0 1h36M0 4.7h36M0 8.4h36M0 12.1h36M0 15.8h36M0 19.5h36M0 23h36"/><rect width="16" height="13" fill="#28467e"/>'+Array.from({length:20},(_,j)=>'<circle fill="white" r=".7" cx="'+(2+j%5*3)+'" cy="'+(2+Math.floor(j/5)*3)+'"/>').join(''),
+'<rect width="36" height="24" fill="#2045a0"/>'+Array.from({length:12},(_,j)=>'<circle fill="#ffda41" r="1.08" cx="'+(18+7.4*Math.cos(j*Math.PI/6))+'" cy="'+(12+7.4*Math.sin(j*Math.PI/6))+'"/>').join(''),
+'<rect width="36" height="24" fill="#2188c2"/><g fill="none" stroke="white" stroke-width="1.2"><circle cx="18" cy="12" r="8"/><ellipse cx="18" cy="12" rx="4" ry="8"/><path d="M10 12h16M12 7h12M12 17h12"/></g>',
+'<rect width="36" height="24" fill="white"/><g transform="rotate(33.7 18 12)"><circle cx="18" cy="12" r="6" fill="#174d9c"/><path d="M12 12a6 6 0 0 1 12 0a3 3 0 0 0-6 0a3 3 0 0 1-6 0" fill="#c62946"/><path stroke="#141c22" d="M6 9v6M7.5 9v6M9 9v6M27 9v2.5m0 1v2.5M28.5 9v2.5m0 1v2.5M30 9v2.5m0 1v2.5"/></g><path stroke="#141c22" transform="rotate(-33.7 18 12)" d="M6 9v6M7.5 9v2.5m0 1v2.5M9 9v6M27 9v2.5m0 1v2.5M28.5 9v6M30 9v2.5m0 1v2.5"/>'
+]
+let current=0,csv=[]
+const today=()=>{let now=new Date();return new Date(now-now.getTimezoneOffset()*60000).toISOString().slice(0,10)}
+const field=(i,k)=>$(k+i)
+$('tabs').innerHTML=order.map(i=>`<button id="tab${i}" role="tab" aria-controls="panel" onclick="activate(${i})"><svg aria-hidden="true" width="30" height="20" viewBox="0 0 36 24">${symbols[i]}</svg>${names[i]}<small>${markets[i]}</small></button>`).join('')
+$('tabs').onkeydown=e=>{if(['ArrowRight','ArrowLeft','Home','End'].includes(e.key)){e.preventDefault();activate(e.key==='Home'?0:e.key==='End'?2:order[(order.indexOf(current)+(e.key==='ArrowRight'?1:3))%4]);field(current,'tab').focus()}}
+$('forms').innerHTML=order.map(i=>`<form id="form${i}" hidden>
+<div class="fields"><div><label for="sel${i}">${i===2?'평가 유형':'위험등급 및 신청 경로'}</label><select id="sel${i}">${data[i].map((d,j)=>`<option value="${j}" ${defaults[i]===j?'selected':''}>${nameOf(i,d)}</option>`).join('')}</select></div>
+<div><label for="start${i}">착수 예정일</label><input id="start${i}" type="date" required min="1900-01-01" max="9900-12-31" value="${today()}"></div></div>
+${i===2?'<p><a href="'+refs[2][2][1]+'" target="_blank" rel="noopener">WHO 대상 품목 확인 ↗</a></p>':''}
+${i!==3?`<label for="fx${i}">적용 환율 <small>1 ${units[i]}당 원화</small></label><input id="fx${i}" type="number" required min="0.01" step="0.01" max="100000" value="${i===1?1550:1400}"><p>기획용 가정 환율입니다. 필요 시 수정하세요.</p>`:''}
+${i===0?'<label class="flex"><input type="checkbox" id="sbd">FDA 소기업 감면 자격 승인</label><label class="flex"><input type="checkbox" id="reg">시설등록비 1회 포함</label>':''}
+<details open><summary>사전 준비기간 · 개월</summary><div class="pair">${pair(i,'prep',240)}</div><p>자료 준비 및 시험에 필요한 기간을 더합니다.</p></details>
+<details open><summary>추가 비용 · 만원</summary><div class="pair">${pair(i,'extra',10000000)}</div><p>시험, 번역, 외부 대행 등 별도 견적을 입력하세요.</p></details>
+</form>`).join('')
+function pair(i,k,max){return ['최소','최대'].map((s,j)=>`<label>${s}<input aria-label="${k==='prep'?'준비기간':'추가 비용'} ${s}" id="${k}${j}${i}" type="number" step="0.1" min="0" max="${max}" required value="0"></label>`).join('')}
+function activate(i){
+ current=i
+ for(const j of order){
+  field(j,'form').hidden=i!==j
+  field(j,'tab').setAttribute('aria-selected',j===i)
+  field(j,'tab').tabIndex=j===i?0:-1
+ }
+ $('panel').setAttribute('aria-labelledby','tab'+i)
+ render()
+}
+function resetMarket(){field(current,'form').reset();render()}
+function estimate(i,d,fx,sbd,reg,prep,extra){
+ const entry=i===0&&sbd&&d[7]?[d[7],d[7]]:d.slice(4,6)
+ const registration=i===0&&reg?13785:0
+ return [0,1].map(j=>{
+  const months=+(prep[j]+d[2+j]).toFixed(1)
+  const application=Math.round(entry[j]*fx),facility=Math.round(registration*fx),other=Math.round(extra[j]*10000)
+  return {months,application,facility,other,total:application+facility+other,original:entry[j]+registration}
+ })
+}
+function render(){
+ const i=current,get=k=>field(i,k).value,d=data[i][get('sel')],fx=i===3?1:+get('fx')
+ const prep=[+get('prep0'),+get('prep1')],extra=[+get('extra0'),+get('extra1')]
+ const reg=i===0&&$('reg').checked,sbd=i===0&&$('sbd').checked
+ const label=nameOf(i,d),pending=i===2&&!d[3]
+ const message=pending?'대상 품목과 신청 자격을 확인한 후 전체 평가 또는 간소화 평가를 선택하세요.':!field(i,'form').checkValidity()?'착수일, 환율 및 최소·최대 입력값을 확인하세요.':prep[0]>prep[1]||extra[0]>extra[1]?'최소값은 최대값을 초과할 수 없습니다.':''
+ $('market').textContent=names[i]+' · '+markets[i]
+ $('route').textContent=label
+ $('error').hidden=!message
+ $('error').textContent=message
+ $('result').hidden=$('csv').disabled=$('print').disabled=!!message
+ if(message)return
+ const vals=estimate(i,d,fx,sbd,reg,prep,extra),[lo,hi]=vals,dates=vals.map(v=>date(v.months))
+ const won=n=>fmt(n)+'원',simple=n=>fmt(+(n/10000).toFixed(2))
+ const rate=i===3?'원화 기준':'1 '+units[i]+' = '+won(fx)
+ const base=units[i]+' '+(hi.original===lo.original?fmt(lo.original):range(lo.original,hi.original))
+ const scope=['시설등록비 '+(reg?'1회 포함':'제외')+' · '+(sbd&&d[7]?'소기업 감면 적용':'일반 기준')+' · 연간 유지비 별도','BSI 공개요율 예시 · 출장, 외부시험, 사후심사 비용 별도','제품 1건 기준 · 별도 성능평가 및 연간 비용 제외','전자민원 ~ 방문·우편 기준 · GMP, 업허가 및 선행 심사비 별도'][i]
+ const review=['제품 코드와 면제 요건, 동등제품 유무를 확인하세요. 시설등록비는 동일 시설에서 여러 품목을 진행할 때 중복 산입하지 마세요.','사용 목적에 따른 분류, 멸균 여부 및 인증기관의 실제 심사 견적을 확인하세요. 자체선언도 기술문서와 성능평가 준비가 필요합니다.','WHO 사전적격성평가는 국가별 판매 허가와 별개입니다. 대상 목록, 간소화 자격 및 별도 성능평가 일정을 확인하세요.','2등급 인증은 선행 심사 완료를 전제로 합니다. 허가 대상 여부와 임상적 성능자료 필요성을 확인하세요. 법정 신개발의료기기는 제외합니다.'][i]
+ $('report').textContent=[$('product').value||'품목명 미입력','착수 '+get('start'),'자료 기준 2026.12.16','기획 검토용'].join('  |  ')
+ $('time').innerHTML=range(lo.months,hi.months)+' <i>개월</i>'
+ $('dates').textContent='완료 '+dates.join(' ~ ')
+ $('cost').innerHTML=simple(lo.total)+' ~ '+simple(hi.total)+' <i>만원</i>'
+ $('local').textContent=i===3?'최소 '+won(lo.total)+' · 최대 '+won(hi.total):'추가 비용 제외 · '+base
+ $('schedule').innerHTML=vals.map((v,j)=>`<div class="duration"><strong>${j?'최대':'최소'}</strong><div class="rail"><i style="width:${100*prep[j]/hi.months}%"></i><i style="width:${100*d[2+j]/hi.months}%"></i></div><b>${v.months}개월</b><small>${dates[j]}</small></div>`).join('')
+ $('goal').textContent='착수 '+get('start')+'　·　준비 '+range(...prep)+'개월 + 신청·심사 '+range(d[2],d[3])+'개월　|　'+d[6]
+ $('rate').textContent=rate
+ let lines=[[i===1?'인증기관 심사비 추정':'신청 수수료','application']]
+ if(reg)lines.push(['시설등록비','facility'])
+ lines.push(['추가 비용','other'],['예상 합계','total'])
+ $('rows').innerHTML=lines.map(([title,key])=>`<tr><td>${title}</td><td>${won(lo[key])}</td><td>${won(hi[key])}</td></tr>`).join('')
+ $('scope').textContent=scope
+ $('review').textContent=review
+ csv=[['품목명',$('product').value],['시장',names[i],markets[i]],['신청 경로',label],['자료 기준','2026-12-16'],['착수',get('start')],['환율',rate],['항목','최소','최대'],['준비(개월)',...prep],['신청 및 심사(개월)',d[2],d[3]],['총 기간(개월)',lo.months,hi.months],['완료일',...dates],['추가 비용 제외('+units[i]+')',lo.original,hi.original],...lines.map(([n,k])=>[n+'(원)',lo[k],hi[k]]),['심사 기준',d[6]],['비용 범위',scope],['검토 사항',review],['기획용 추정치','최대치는 보장된 상한이 아닙니다'],...refs[i].slice(2)]
+}
+function sources(){
+ const [title,info,...links]=refs[current]
+ $('refs').innerHTML=`<hr><b>${title}</b><p>${info}</p>${links.map(([n,u])=>`<a target="_blank" rel="noopener" href="${u}">${n} ↗</a>`).join('')}<hr><b>경로별 기획 기간</b><p>${data[current].filter(d=>d[3]).map(d=>nameOf(current,d)+'　'+range(d[2],d[3])+'개월 · '+d[6]).join('<br>')}</p><p>신청·심사 기간은 공식 목표 또는 조사 결과에 대기와 보완 가능성을 반영한 가정입니다. 면제와 자체선언은 등록 또는 문서 마무리 기간입니다. 사전 준비기간은 별도로 더하며 소수 개월은 30일 기준입니다. 고정 요금은 최소·최대가 같습니다. 요약 금액은 만원 단위 소수 둘째 자리까지 표시합니다.</p>`
+ $('modal').showModal()
+ $('modal').scrollTop=0
+}
+$('forms').oninput=render
+$('forms').onsubmit=e=>e.preventDefault()
+$('product').oninput=render
+activate(0)
+
+</script></html>
